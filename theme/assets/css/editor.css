@@ -1,0 +1,20 @@
+:root {
+  --lp-navy: #14243a;
+  --lp-accent: #f59e0b;
+  --lp-link: #1e40af;
+}
+.editor-styles-wrapper {
+  font-family: "Outfit", "Segoe UI", sans-serif;
+  color: #182230;
+}
+.editor-styles-wrapper h1,
+.editor-styles-wrapper h2,
+.editor-styles-wrapper h3 {
+  font-family: "Fraunces", Palatino, Georgia, serif;
+  color: var(--lp-navy);
+}
+
+.editor-styles-wrapper .lp-block-actions {
+  display: flex;
+  margin-top: 0.75rem;
+}

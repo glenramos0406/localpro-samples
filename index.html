@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LocalPro sample homepages</title>
+  <meta name="description" content="Six LocalPro sample homepages for plumbing, HVAC, electrical, cleaning, construction, and landscaping.">
+  <link rel="stylesheet" href="/localpro-samples/theme/assets/css/localpro.min.css">
+  <link rel="stylesheet" href="/localpro-samples/theme/assets/css/blocks.css">
+  <link rel="stylesheet" href="/localpro-samples/theme/style.css">
+  <link rel="stylesheet" href="/localpro-samples/theme/assets/css/type.css">
+  <style>
+    .sample-wrap { width: min(calc(100% - 2rem), 1180px); margin: 0 auto; }
+    .sample-home .lp-menu a svg { width: 18px; height: 18px; flex: none; }
+    .sample-home .lp-menu a { gap: .45rem; }
+    .sample-home .lp-footer__links a {
+      display: grid;
+      grid-template-columns: 1.25rem auto;
+      align-items: center;
+      column-gap: .65rem;
+      line-height: 1.2;
+    }
+    .sample-home .lp-footer__links svg {
+      width: 1.15rem;
+      height: 1.15rem;
+      display: block;
+      justify-self: center;
+    }
+    .sample-intro { background: var(--lp-soft); border-bottom: 1px solid var(--lp-line); padding: 3.2rem 0 2.6rem; }
+    .sample-intro h1 { margin: .2rem 0 .6rem; }
+    .sample-intro p { max-width: 40rem; margin: 0; color: var(--lp-muted); }
+    .sample-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; padding: 2.5rem 0 4rem; }
+    .sample-card { display: flex; flex-direction: column; min-height: 100%; border: 1px solid var(--lp-line); border-radius: 18px; overflow: hidden; background: #fff; color: inherit; text-decoration: none; box-shadow: var(--lp-shadow-sm); }
+    .sample-card:hover { transform: translateY(-3px); border-color: #c9d4e5; }
+    .sample-card__bar { display: block; height: .45rem; }
+    .sample-card__body { display: flex; flex-direction: column; gap: .35rem; padding: 1.15rem 1.25rem 1.35rem; }
+    .sample-card__kicker { color: var(--lp-blue); font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    .sample-card strong { font-family: var(--lp-font-display); font-size: 1.45rem; line-height: 1.2; }
+    .sample-card__body > span:last-child { color: var(--lp-muted); }
+    .sample-home .lp-footer__grid { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); }
+    .sample-home .lp-footer__links a svg { color: var(--lp-accent); }
+    @media (max-width: 700px) {
+      .sample-home .lp-footer__grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body class="sample-home">
+  <header class="lp-header lp-header--standard lp-header--sticky">
+    <div class="lp-container lp-header__bar">
+      <a class="lp-logo" href="/localpro-samples/" rel="home"><svg class="lp-logo__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="12" fill="currentColor"/><path d="M20 8.5c-4.3 0-7.6 3.3-7.6 7.5 0 5.6 7.6 13 7.6 13s7.6-7.4 7.6-13c0-4.2-3.3-7.5-7.6-7.5zm0 10.2a2.6 2.6 0 1 1 0-5.2 2.6 2.6 0 0 1 0 5.2z" fill="#F59E0B"/></svg><span class="lp-logo__word">LocalPro</span></a>
+      <nav class="lp-nav" aria-label="Sample pages">
+        <button class="lp-nav__toggle" type="button" aria-expanded="false" aria-controls="lp-menu">
+          <span class="lp-sr">Menu</span>
+          <span class="lp-burger"></span>
+        </button>
+        <div id="lp-menu" class="lp-nav__panel">
+          <ul id="lp-primary-menu" class="lp-menu"><li class="menu-item"><a href="/localpro-samples/plumbing/"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.2 6 10a6 6 0 0 1-12 0c0-3.8 6-10 6-10z"/></svg><span>Plumbing</span></a></li><li class="menu-item"><a href="/localpro-samples/hvac/"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M4.9 6.5l14.2 11M19.1 6.5 4.9 17.5M12 8l-2-2M12 8l2-2M12 16l-2 2M12 16l2 2"/></svg><span>HVAC</span></a></li><li class="menu-item"><a href="/localpro-samples/electrical/"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg><span>Electrical</span></a></li><li class="menu-item"><a href="/localpro-samples/cleaning/"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/></svg><span>Cleaning</span></a></li><li class="menu-item"><a href="/localpro-samples/construction/"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 12-8 8M14 4l6 6-4 1-7-7 1-4 4 4z"/></svg><span>Construction</span></a></li><li class="menu-item"><a href="/localpro-samples/landscaping/"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 11 11 4 20 4 20 13 13 19 5 19z"/><path d="M8 16c2-2 4-5 5-8"/></svg><span>Landscaping</span></a></li></ul>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="sample-intro">
+      <div class="sample-wrap">
+        <p class="sample-card__kicker">LocalPro</p>
+        <h1>Sample homepages</h1>
+        <p>The same theme, set up for six kinds of home-service companies. Choose an industry to open its homepage.</p>
+      </div>
+    </section>
+    <div class="sample-wrap sample-grid">
+    <a class="sample-card" href="/localpro-samples/plumbing/">
+      <span class="sample-card__bar" style="background:#F59E0B"></span>
+      <span class="sample-card__body">
+        <span class="lp-icon-badge" style="color:#F59E0B;background:#F59E0B22"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.2 6 10a6 6 0 0 1-12 0c0-3.8 6-10 6-10z"/></svg></span>
+        <span class="sample-card__kicker">Plumbing</span>
+        <strong>Northline Plumbing</strong>
+        <span>Plumbing repairs and installations, done right the first time.</span>
+      </span>
+    </a>
+    <a class="sample-card" href="/localpro-samples/hvac/">
+      <span class="sample-card__bar" style="background:#F59E0B"></span>
+      <span class="sample-card__body">
+        <span class="lp-icon-badge" style="color:#F59E0B;background:#F59E0B22"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M4.9 6.5l14.2 11M19.1 6.5 4.9 17.5M12 8l-2-2M12 8l2-2M12 16l-2 2M12 16l2 2"/></svg></span>
+        <span class="sample-card__kicker">HVAC</span>
+        <strong>Summit Air Comfort</strong>
+        <span>Heating and cooling that keeps the house comfortable year-round.</span>
+      </span>
+    </a>
+    <a class="sample-card" href="/localpro-samples/electrical/">
+      <span class="sample-card__bar" style="background:#F59E0B"></span>
+      <span class="sample-card__body">
+        <span class="lp-icon-badge" style="color:#F59E0B;background:#F59E0B22"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg></span>
+        <span class="sample-card__kicker">Electrical</span>
+        <strong>Brightpath Electric</strong>
+        <span>Licensed electricians for safe, modern home electrical work.</span>
+      </span>
+    </a>
+    <a class="sample-card" href="/localpro-samples/cleaning/">
+      <span class="sample-card__bar" style="background:#F59E0B"></span>
+      <span class="sample-card__body">
+        <span class="lp-icon-badge" style="color:#F59E0B;background:#F59E0B22"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/></svg></span>
+        <span class="sample-card__kicker">Cleaning</span>
+        <strong>Clearhouse</strong>
+        <span>A cleaner home, on a schedule you can count on.</span>
+      </span>
+    </a>
+    <a class="sample-card" href="/localpro-samples/construction/">
+      <span class="sample-card__bar" style="background:#F59E0B"></span>
+      <span class="sample-card__body">
+        <span class="lp-icon-badge" style="color:#F59E0B;background:#F59E0B22"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 12-8 8M14 4l6 6-4 1-7-7 1-4 4 4z"/></svg></span>
+        <span class="sample-card__kicker">Construction</span>
+        <strong>Fieldstone Builders</strong>
+        <span>Home construction and renovations built around the way you live.</span>
+      </span>
+    </a>
+    <a class="sample-card" href="/localpro-samples/landscaping/">
+      <span class="sample-card__bar" style="background:#F59E0B"></span>
+      <span class="sample-card__body">
+        <span class="lp-icon-badge" style="color:#F59E0B;background:#F59E0B22"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 11 11 4 20 4 20 13 13 19 5 19z"/><path d="M8 16c2-2 4-5 5-8"/></svg></span>
+        <span class="sample-card__kicker">Landscaping</span>
+        <strong>Greenlane Landscapes</strong>
+        <span>Outdoor spaces designed, built, and cared for.</span>
+      </span>
+    </a>
+    </div>
+  </main>
+  <footer class="lp-footer">
+    <div class="lp-container lp-footer__grid">
+      <div>
+        <a class="lp-logo" href="/localpro-samples/"><svg class="lp-logo__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="12" fill="currentColor"/><path d="M20 8.5c-4.3 0-7.6 3.3-7.6 7.5 0 5.6 7.6 13 7.6 13s7.6-7.4 7.6-13c0-4.2-3.3-7.5-7.6-7.5zm0 10.2a2.6 2.6 0 1 1 0-5.2 2.6 2.6 0 0 1 0 5.2z" fill="#F59E0B"/></svg><span class="lp-logo__word">LocalPro</span></a>
+        <p>Sample homepages for plumbing, heating and cooling, electrical, cleaning, construction, and landscaping.</p>
+      </div>
+      <div>
+        <h2>Industries</h2>
+        <ul class="lp-footer__links"><li><a href="/localpro-samples/plumbing/"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.2 6 10a6 6 0 0 1-12 0c0-3.8 6-10 6-10z"/></svg><span>Plumbing</span></a></li><li><a href="/localpro-samples/hvac/"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M4.9 6.5l14.2 11M19.1 6.5 4.9 17.5M12 8l-2-2M12 8l2-2M12 16l-2 2M12 16l2 2"/></svg><span>HVAC</span></a></li><li><a href="/localpro-samples/electrical/"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg><span>Electrical</span></a></li><li><a href="/localpro-samples/cleaning/"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/></svg><span>Cleaning</span></a></li><li><a href="/localpro-samples/construction/"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 12-8 8M14 4l6 6-4 1-7-7 1-4 4 4z"/></svg><span>Construction</span></a></li><li><a href="/localpro-samples/landscaping/"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 11 11 4 20 4 20 13 13 19 5 19z"/><path d="M8 16c2-2 4-5 5-8"/></svg><span>Landscaping</span></a></li></ul>
+      </div>
+    </div>
+    <div class="lp-container lp-footer__base">
+      <p>© 2026 LocalPro. All rights reserved.</p>
+      <p><a href="/localpro-samples/">LocalPro</a></p>
+    </div>
+  </footer>
+  <script src="/localpro-samples/theme/assets/js/localpro.min.js" defer></script>
+</body>
+</html>
